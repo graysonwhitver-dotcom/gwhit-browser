@@ -1,0 +1,11 @@
+gwhit-browser/
+├── package.json
+├── server.js
+├── .env.example
+├── .gitignore
+├── README.md
+└── public/
+├── index.html
+├── styles.css
+├── app.js
+└── favicon.svg

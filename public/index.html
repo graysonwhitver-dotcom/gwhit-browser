@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#080d16">
+
+<title>GWhit Browser</title>
+
+<link rel="icon" href="favicon.svg">
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<div class="app-shell">
+
+<header class="topbar">
+<div class="brand">
+<span class="brand-mark">G</span>
+<div>
+<strong>GWHIT</strong>
+<small>BROWSER</small>
+</div>
+</div>
+
+<div class="status">
+<span class="pulse"></span>
+<span id="statusText">Checking server...</span>
+</div>
+</header>
+
+<main>
+
+<section class="hero">
+<p class="eyebrow">YOUR WEB WORKSPACE</p>
+
+<h1>Explore <span>your web.</span></h1>
+
+<p class="sub">
+Your personal web workspace for searching,
+bookmarks and website testing.
+</p>
+
+<form id="searchForm" class="searchbar">
+<span class="search-icon">⌕</span>
+
+<input
+id="searchInput"
+placeholder="Search the web or enter a URL..."
+autocomplete="off"
+>
+
+<button type="submit">
+GO ↗
+</button>
+</form>
+
+<p class="hint">
+Search powered by DuckDuckGo
+</p>
+</section>
+
+<section class="section">
+
+<div class="section-heading">
+<div>
+<p class="eyebrow">QUICK ACCESS</p>
+<h2>Your launchpad</h2>
+</div>
+
+<button id="addBookmark" class="ghost">
++ Add bookmark
+</button>
+</div>
+
+<div id="bookmarks" class="bookmark-grid"></div>
+
+</section>
+
+<section class="section test-panel">
+
+<p class="eyebrow">DEVELOPER TOOL</p>
+
+<h2>Authorized site preview</h2>
+
+<p class="muted">
+Test HTML pages on domains you own or have
+permission to inspect.
+</p>
+
+<form id="previewForm" class="preview-form">
+<input
+id="previewUrl"
+type="url"
+placeholder="https://example.com"
+required
+>
+
+<button type="submit">
+TEST SITE
+</button>
+</form>
+
+<pre id="previewOutput" class="output">
+Waiting for a test URL...
+</pre>
+
+</section>
+
+</main>
+
+<footer>
+GWhit Browser <span>•</span> Built for the web
+</footer>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
